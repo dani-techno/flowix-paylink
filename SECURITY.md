@@ -13,7 +13,7 @@ Please do not create public GitHub issues for security vulnerabilities.
 Report security issues privately to:
 
 ```text
-security@flowix.web.id
+security@inovixa.web.id
 ```
 
 Please include:
