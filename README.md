@@ -436,4 +436,4 @@ If this project helps you:
 
 MIT License
 
-Copyright (c) 2026 Flowix Technology
+Copyright (c) 2026 Inovixa Technologies
